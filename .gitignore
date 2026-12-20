@@ -1,0 +1,12 @@
+# lenacruz-oss26 local ignores (40c3bc)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.ruff_cache/
+*.log
+coverage.xml
